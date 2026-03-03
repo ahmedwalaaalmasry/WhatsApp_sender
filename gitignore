@@ -1,0 +1,18 @@
+# PyInstaller build output
+dist/
+build/
+*.spec
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# ChromeDriver (auto-downloaded)
+chromedriver_145/
+
+# WhatsApp session (personal data)
+whatsapp_bot_profile/
+
+# Debug screenshots
+whatsapp_debug.png
